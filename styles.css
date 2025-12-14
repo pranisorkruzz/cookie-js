@@ -1,0 +1,39 @@
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  width: auto;
+  font-family: "Gill Sans", "Gill Sans MT", Calibri, "Trebuchet MS", sans-serif;
+}
+.container {
+  position: relative;
+  height: 100%;
+  width: 100vw;
+  background-color: rgb(104, 104, 208);
+}
+
+.cookie-container {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  background-color: white;
+  padding: 10px;
+  margin: 20px;
+  height: 120px;
+  width: 300px;
+  border-radius: 20px;
+}
+.cookie-button {
+  display: flex;
+  justify-content: space-evenly;
+}
+
+button {
+  font-size: 15px;
+  background-color: rgb(104, 104, 208);
+  color: white;
+  border-radius: 10px;
+}
+button:hover {
+  cursor: pointer;
+}
